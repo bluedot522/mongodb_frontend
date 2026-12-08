@@ -6,7 +6,7 @@ addEventListener("DOMContentLoaded", async function(){
 async function deleteSong(songID){
     const songId = songID
 
-    const response = await fetch("http://localhost:3000/api/delete/" + songId,{
+    const response = await fetch("https://mongodb-backend-fixx.onrender.com//api/delete/" + songId,{
         method: "DELETE"
     })
 
@@ -22,7 +22,7 @@ async function deleteSong(songID){
 }
 
 async function getAllSongs(){
-    const response = await fetch("http://localhost:3000/api/songs")
+    const response = await fetch("https://mongodb-backend-fixx.onrender.com//api/songs")
     const songs = await response.json()
 
     let html = ""

@@ -13,7 +13,7 @@ async function addSong(){
     }
 
     //send a POST request to the backed to our backend song api
-    const response = await fetch("http://localhost:3000/api/songs",{
+    const response = await fetch("https://mongodb-backend-fixx.onrender.com/api/songs",{
         method: "POST",
         headers: {"Content-Type" : "application/json"},
         body: JSON.stringify(song)
